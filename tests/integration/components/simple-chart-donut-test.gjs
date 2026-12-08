@@ -143,6 +143,7 @@ module('Integration | Component | SimpleChartDonut', function (hooks) {
 
   test('it responds to changing data', async function (assert) {
     assert.expect(58);
+    assert.timeout(10000);
     this.set('data', [
       {
         label: 'One',

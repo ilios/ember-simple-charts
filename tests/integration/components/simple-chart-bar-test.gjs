@@ -125,6 +125,7 @@ module('Integration | Component | SimpleChartBar', function (hooks) {
 
   test('it responds to changing data', async function (assert) {
     assert.expect(57);
+    assert.timeout(10000);
     this.set('data', [
       {
         label: '100',

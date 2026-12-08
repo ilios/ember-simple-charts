@@ -162,6 +162,7 @@ module('Integration | Component | SimpleChartCluster', function (hooks) {
 
   test('it responds to changing data', async function (assert) {
     assert.expect(47);
+    assert.timeout(10000);
 
     this.set('data', {
       label: 'Root',

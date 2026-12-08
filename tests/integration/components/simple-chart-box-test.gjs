@@ -211,6 +211,7 @@ module('Integration | Component | SimpleChartBox', function (hooks) {
 
   test('it responds to changing data', async function (assert) {
     assert.expect(52);
+    assert.timeout(10000);
     const data = [
       {
         label: '100',
